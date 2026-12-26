@@ -1,0 +1,4 @@
+# local ignores - laurent-ops1
+target/
+.env.*.local
+*.log
